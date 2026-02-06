@@ -1,0 +1,56 @@
+
+### Создать датчик
+POST http://localhost:8000/api/sensors/
+Content-Type: application/json
+
+{
+  "name": "ESP32-Kitchen",
+  "description": "Датчик на кухне за холодильником"
+}
+
+###
+
+### Создать датчик
+POST http://localhost:8000/api/sensors/
+Content-Type: application/json
+
+{
+  "name": "ESP32-Kitchen",
+  "description": "Перенес датчик на балкон"
+}
+
+###
+
+POST http://localhost:8000/api/measurements/
+Content-Type: application/json
+
+{"sensor_id": 1, "temperature": 22.5}
+
+###
+
+POST http://localhost:8000/api/measurements/
+Content-Type: application/json
+
+{"sensor_id": 1, "temperature": 33.5}
+
+###
+
+POST http://localhost:8000/api/measurements/
+Content-Type: application/json
+
+{"sensor_id": 2, "temperature": 10.5}
+
+###
+
+POST http://localhost:8000/api/measurements/
+Content-Type: application/json
+
+{"sensor_id": 2, "temperature": 44.5}
+
+###
+
+GET http://localhost:8000/api/sensors/
+
+###
+
+GET http://localhost:8000/api/sensors/1/
